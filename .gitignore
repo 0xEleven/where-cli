@@ -1,0 +1,4 @@
+/target
+*.hidx
+*.tmp
+.DS_Store

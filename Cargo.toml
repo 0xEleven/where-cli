@@ -1,0 +1,16 @@
+[package]
+name = "where-cli"
+version = "0.2.0"
+edition = "2021"
+license = "GPL-3.0"
+description = "Fast terminal file search & TUI for lazy people who hate find"
+
+[[bin]]
+name = "here"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
